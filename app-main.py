@@ -12,7 +12,7 @@ from sklearn.preprocessing import StandardScaler
 vars = ["SCCA", "Mimecan"]
 
 # 加载模型
-mm = joblib.load('./decision_tree.pkl')
+mm = joblib.load('./logistic_regression.pkl')
 
 # 用训练集计算正态化参数
 train_df = pd.read_excel('./data_train.xlsx')
