@@ -1,6 +1,5 @@
 import os
 
-import openpyxl
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -12,7 +11,7 @@ from sklearn.preprocessing import StandardScaler
 vars = ["SCCA", "Mimecan"]
 
 # 加载模型
-mm = joblib.load('./logistic_regression.pkl')
+mm = joblib.load('./decision_tree.pkl')
 
 # 用训练集计算正态化参数
 train_df = pd.read_excel('./data_train.xlsx')
